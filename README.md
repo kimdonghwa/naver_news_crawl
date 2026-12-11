@@ -58,16 +58,17 @@ This is for daily monitoring every morning!
 
 ```powershell
 .\naver_news_crawler.exe
-
+```
 ### 3.2 Python으로 실행하는 경우
 
 필요 패키지를 먼저 설치합니다.
-
+```powershell
 py -3.9 -m pip install pandas openpyxl requests beautifulsoup4
-
+```
 그다음 app_cli.py를 실행합니다.
-
+```powershell
 py -3.9 app_cli.py
+```
 ## 4. 입력값 설명
 
 프로그램을 실행하면 아래 순서대로 입력합니다.
@@ -267,16 +268,16 @@ URL 기준으로 중복 제거
 app_cli.py 또는 naver_news_crawler.py를 수정했다면 exe 파일을 다시 만들어야 합니다.
 
 PowerShell에서 아래 명령어를 실행합니다.
-
+```powershell
 cd C:\Users\USER\Desktop\Jupyter
 py -3.9 -m PyInstaller --onefile --name naver_news_crawler app_cli.py
-
+```
 빌드가 꼬였거나 예전 코드가 계속 실행되는 것 같으면 기존 빌드 파일을 삭제한 뒤 다시 만듭니다.
-
+```powershell
 Remove-Item -Recurse -Force build, dist
 Remove-Item -Force naver_news_crawler.spec
 py -3.9 -m PyInstaller --onefile --name naver_news_crawler app_cli.py
-
+```
 완료 후 실행 파일은 아래 경로에 생성됩니다.
 
 dist\naver_news_crawler.exe
